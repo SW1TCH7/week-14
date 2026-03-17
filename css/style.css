@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+body {
+    background-color: rgba(54, 229, 220, 0.75);
+}
+
+.container {
+    width: 75%;
+    margin: 0 auto;
+    text-align: center;
+    font-family: "Iosevka Charon Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+ul {
+    list-style: none;
+    padding-inline-start: 0;
+}
+
+img {
+    width:350px;
+}
+
+footer {
+    position: fixed;
+    margin: 0 auto; 
+    left: 0;
+    right: 0;   
+    bottom: 0;
+}
